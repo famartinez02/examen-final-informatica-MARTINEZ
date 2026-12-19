@@ -9,3 +9,4 @@ Informe de **1 a 2 páginas** con estas secciones:
 
 ## Entrega
 Subí a esta carpeta **únicamente** el archivo `informe.docx`.
+[informe_riesgos_prevencion_lodge.docx](https://github.com/user-attachments/files/36594459/informe_riesgos_prevencion_lodge.docx)
