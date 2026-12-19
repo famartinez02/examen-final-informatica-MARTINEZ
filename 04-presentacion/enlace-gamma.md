@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:[[GAMA](https://gamma.app/docs/MARTINEZ-FLORENCIA-o95grwf5yzxpo6v)]**
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
